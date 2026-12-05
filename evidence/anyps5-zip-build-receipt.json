@@ -1,0 +1,10 @@
+{
+  "case": "Intel Graphics #1637",
+  "artifact": "AnyPS5 synthetic fixture ZIP",
+  "finished_utc": "2026-12-04T13:57:12.167812+00:00",
+  "success": true,
+  "verified_stage": "build",
+  "crash_run_from_this_build": "pending",
+  "standalone_vulkan_sample": "pending",
+  "archive_custody": "The repository owner retains the original ZIP locally."
+}

@@ -1,0 +1,29 @@
+{
+  "case": "Intel Graphics #1637",
+  "basic_vulkan_triangle": {
+    "result": "pass",
+    "started_utc": "2026-12-05T00:15:01.3013341Z",
+    "finished_utc": "2026-12-05T00:15:01.6709219Z",
+    "exit_code": 0,
+    "gpu": "Intel Arc A770 (8086:56a0)",
+    "driver": "32.0.101.9175",
+    "windows_build": "26300.10075",
+    "pixels_checked": 5,
+    "pixel_mismatches": 0,
+    "validation_errors": 0,
+    "validation_warnings": 0,
+    "scope": "Basic Vulkan rendering"
+  },
+  "historical_anyps5_comparisons": {
+    "ordinary_tessellation": {
+      "passed": 5,
+      "total": 5,
+      "reference": "https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637"
+    },
+    "other_mesh_tests": {
+      "passed": 10,
+      "total": 10,
+      "reference": "https://github.com/boykopovar/AnyPS5/issues/15371#issuecomment-7412150796"
+    }
+  }
+}

@@ -25,15 +25,15 @@ The original report records five failures in five runs of the affected fixture a
 
 | Evidence | What it establishes | Where it is held |
 | --- | --- | --- |
-| Historical crash observations and paired QA results | Six diagnostic process terminations on the Arc A770. The archived debugger recorded the module, exception, and fast-fail subcode above. | This README summarizes the records. The original observations and paired results are held locally by the repository owner. |
-| A770 comparison and basic Vulkan triangle control | Other mesh tests and ordinary tessellation passed. A separate triangle on the same GPU, driver, and Windows build passed all five pixel checks. | This README links the public comparison. The original triangle result is held locally. |
-| AnyPS5 fixture ZIP and build completion receipt | The ZIP uses the AnyPS5 synthetic fixture. Its build completed successfully on 4 December 2026 at 13:57 UTC. | The original ZIP and receipt are held locally. |
+| Historical crash observations and paired QA results | Six diagnostic process terminations on the Arc A770. The archived debugger recorded the module, exception, and fast-fail subcode above. | [Redacted crash summary](evidence/crash-summary.md). The repository owner retains the original observations and paired results. |
+| A770 comparison and basic Vulkan triangle control | Other mesh tests and ordinary tessellation passed. A separate triangle on the same GPU, driver, and Windows build passed all five pixel checks. | [Passing control results](evidence/passing-controls.json). The repository owner retains the original records. |
+| AnyPS5 fixture ZIP and build completion receipt | The ZIP uses the AnyPS5 synthetic fixture. Its build completed successfully on 4 December 2026 at 13:57 UTC. | [Build receipt](evidence/anyps5-zip-build-receipt.json). The repository owner retains the original ZIP and receipt. |
 | Intel's request for sample code and reproduction details | The request is open in the Graphics support case. | [Intel Graphics #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637#issuecomment-7393265853) |
 
 ## Private access for the engineer
 
 - Contact the repository owner, `Alexofbulgaria`, with your GitHub username and the evidence you need. The owner can invite the approved GitHub account to this private repository for ongoing collaboration. Collaborator access on a personal GitHub repository includes write access. For a review that only requires reading, the owner can share a copy of the evidence brief over an approved private channel. [GitHub repository permissions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository)
-- Ask the owner for the individual diagnostic records needed for the review. The first set to request is the redacted crash signature and environment record, the paired result summary, the triangle result, and the build completion receipt. The owner retains the original evidence.
+- The evidence inventory links the redacted records available here. Ask the owner which additional diagnostics can be provided privately if the engineer needs more detail.
 - If Intel asks for additional diagnostics, use the private transfer channel agreed with Intel and reference the existing #1637 case. The Intigriti report remains a draft.
 
 ## Outstanding verification
