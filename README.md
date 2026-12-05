@@ -21,16 +21,27 @@ The original report records five failures in five runs of the affected fixture a
 - A basic Vulkan triangle rendered successfully on 5 December 2026 at 00:15 UTC on the same Arc A770, driver 32.0.101.9175, and Windows build 26300.10075. All five pixel checks passed with zero validation errors and zero warnings. This control covers basic Vulkan rendering.
 - A read-only desktop check on 6 December confirmed the same GPU, driver, and Windows build.
 
-## Evidence status
+## Evidence inventory
 
-| Item | Status |
-| --- | --- |
-| Original AnyPS5 observations | Recorded in the tracker and retained in the local QA evidence |
-| Evidence ZIP | Uses the synthetic AnyPS5 fixture. The archive remains in local custody |
-| Build from the ZIP | Completed successfully on 4 December 2026 at 13:57 UTC |
-| Crash run from that build | Pending |
-| Standalone Vulkan sample | Pending |
-| Intel PSIRT submission | Intigriti draft remains unsubmitted |
+| Evidence | What it establishes | Where it is held |
+| --- | --- | --- |
+| Historical crash observations and paired QA results | Six diagnostic process terminations on the Arc A770. The archived debugger recorded the module, exception, and fast-fail subcode above. | This README summarizes the records. The original observations and paired results are held locally by the repository owner. |
+| A770 comparison and basic Vulkan triangle control | Other mesh tests and ordinary tessellation passed. A separate triangle on the same GPU, driver, and Windows build passed all five pixel checks. | This README links the public comparison. The original triangle result is held locally. |
+| AnyPS5 fixture ZIP and build completion receipt | The ZIP uses the AnyPS5 synthetic fixture. Its build completed successfully on 4 December 2026 at 13:57 UTC. | The original ZIP and receipt are held locally. |
+| Intel's request for sample code and reproduction details | The request is open in the Graphics support case. | [Intel Graphics #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637#issuecomment-7393265853) |
+
+## Private access for the engineer
+
+- Contact the repository owner, `Alexofbulgaria`, with your GitHub username and the evidence you need. The owner can invite the approved GitHub account to this private repository for ongoing collaboration. Collaborator access on a personal GitHub repository includes write access. For a review that only requires reading, the owner can share a copy of the evidence brief over an approved private channel. [GitHub repository permissions](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/permission-levels-for-a-personal-account-repository)
+- Ask the owner for the individual diagnostic records needed for the review. The first set to request is the redacted crash signature and environment record, the paired result summary, the triangle result, and the build completion receipt. The owner retains the original evidence.
+- If Intel asks for additional diagnostics, use the private transfer channel agreed with Intel and reference the existing #1637 case. The Intigriti report remains a draft.
+
+## Outstanding verification
+
+- A crash run from the ZIP-started build is pending. Its receipt records a successful build.
+- Intel's requested standalone Vulkan sample and verified reproduction steps are pending. A completed vendor handover would include an execution record tied to the exact sample revision, with the GPU, driver, Windows build, validation-layer version, attempt count, and observed result.
+- Access to a matching Arc A770 test environment for the engineer still needs to be arranged. Record any differences from the historical configuration.
+- The underlying cause, the affected driver range, and any impact beyond application-process termination remain undetermined.
 
 ## Triage request
 
