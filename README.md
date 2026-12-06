@@ -44,7 +44,7 @@ The elevated loader probe explains the earlier missing layer. The original archi
 
 ## Outstanding verification
 
-- The archived-runtime reproduction is documented in the execution record with verified local logs and seven matching runtime hashes. The owner retains the raw logs and full dump. Its relationship to the separate ZIP-started build remains to be established.
+- The 7 December provenance check traced all 12 follow-up crash logs to the archived runtime by the executable path recorded in each log. The separate ZIP-started build succeeded on 4 December. Its crash status remains unverified because the build records contain no execution result. [Execution record](evidence/execution-record-20261207.md) · [ZIP build receipt](evidence/anyps5-zip-build-receipt.json)
 - Intel's requested standalone Vulkan sample and verified reproduction steps are pending. A completed vendor handover would include an execution record tied to the exact sample revision, with the GPU, driver, Windows build, validation-layer version, attempt count, and observed result.
 - Access to a matching Arc A770 test environment for the engineer still needs to be arranged. Record any differences from the historical configuration.
 - The underlying cause, the affected driver range, and any impact beyond application-process termination remain undetermined.
@@ -80,4 +80,4 @@ Run the following in the download folder and compare the resulting hash.
 Get-FileHash -LiteralPath '.\Intel-1637-project-fixture-evidence.zip' -Algorithm SHA256
 ~~~
 
-The AnyPS5 ZIP built successfully. The owner reports six validation-active follow-up crashes. Their exact linkage to this ZIP-started build remains to be recorded. The standalone Vulkan sample remains pending.
+The AnyPS5 ZIP built successfully. All 12 reviewed follow-up crash logs identify the archived runtime. Execution of the ZIP-started build and the standalone Vulkan sample remain unverified.

@@ -4,10 +4,17 @@
   "finished_utc": "2026-12-04T13:57:12.167812+00:00",
   "success": true,
   "verified_stage": "build",
-  "crash_run_from_this_build": "pending",
+  "crash_run_from_this_build": "unverified",
   "standalone_vulkan_sample": "pending",
   "archive_custody": "The ZIP is available in this private repository. The owner retains the local original.",
   "archive_path": "evidence/Intel-1637-project-fixture-evidence.zip",
   "archive_bytes": 82019,
-  "archive_sha256": "66E99B4C019BC871FCC28F4B8A9BECDBD11171ECBF2669E314D48FCBC952573C"
+  "archive_sha256": "66E99B4C019BC871FCC28F4B8A9BECDBD11171ECBF2669E314D48FCBC952573C",
+  "execution_provenance_check": {
+    "reviewed_on": "2026-12-07",
+    "follow_up_crash_logs_reviewed": 12,
+    "logs_identifying_archived_runtime": 12,
+    "logs_identifying_zip_started_build": 0,
+    "zip_started_build_execution_record_found": false
+  }
 }

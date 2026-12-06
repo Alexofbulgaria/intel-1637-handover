@@ -65,7 +65,7 @@ The owner reports restoration of the original machine, Intel Arc A770, driver `3
 
 On 7 December, the assistant independently checked the twelve local run logs, loader probe, selected debugger signature fields, current runtime hashes, and dump checksum. Validation-layer version and the pre-run identity check are recorded from the owner's account. The runtime hashes were also verified at this review.
 
-The layered run logs are dated 7 December 2026 around 00:27 China Standard Time. This is an archived-runtime reproduction. The relationship to the separate ZIP-started build remains to be established.
+The layered run logs are dated 7 December 2026 around 00:27 China Standard Time. The provenance check on 7 December traced the executable path in each follow-up CTest log. All 12 paths identify the archived runtime, including six validation-active runs and six earlier runs. The separate AnyPS5 ZIP-started build has a successful completion receipt dated 4 December. Review of that build's records found no CTest execution record or crash outcome for its executable. [ZIP build receipt](anyps5-zip-build-receipt.json)
 
 ## Elevation and layer discovery
 
