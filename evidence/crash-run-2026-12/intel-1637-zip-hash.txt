@@ -1,0 +1,11 @@
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          66E99B4C019BC871FCC28F4B8A9BECDBD11171ECBF2669E314D48FCBC952573C       E:\qa-anyps5\zip1637-20261204-13…
+
+
+FullName      : E:\qa-anyps5\zip1637-20261204-132839\Intel-1637-project-fixture-evidence.zip
+Length        : 82019
+CreationTime  : 4/12/2026 9:29:26 pm
+LastWriteTime : 4/12/2026 2:29:22 pm
+

@@ -1,0 +1,133 @@
+UpdateCTestConfiguration  from :C:/Users/Alexo/.codex/visualizations/2026/11/26/01a2189a-5a66-70c2-8f6a-84be2575a348/ac1128-b/DartConfiguration.tcl
+Test project C:/Users/Alexo/.codex/visualizations/2026/11/26/01a2189a-5a66-70c2-8f6a-84be2575a348/ac1128-b
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 2459
+    Start 2459: agc_driver_tessellation_geometry
+
+2459: Test command: C:\Users\Alexo\.codex\visualizations\2026\11\26\01a2189a-5a66-70c2-8f6a-84be2575a348\ac1128-b\tests\agc_driver_tessellation_geometry_tests.exe
+2459: Working Directory: C:/Users/Alexo/.codex/visualizations/2026/11/26/01a2189a-5a66-70c2-8f6a-84be2575a348/ac1128
+2459: Environment variables: 
+2459:  ANYPS5_NO_SHADER_CACHE=1
+2459:  APS5_NO_PIPELINE_JOURNAL=1
+2459: Environment variable modifications: 
+2459:  PATH=path_list_prepend:C:/Users/Alexo/.codex/visualizations/2026/11/26/01a2189a-5a66-70c2-8f6a-84be2575a348/ac1128-b/core/libs/libs/unpatched
+2459:  PATH=path_list_prepend:C:/msys64/ucrt64/bin
+2459: Test timeout computed to be: 10000000
+2459: [time] scheduler tick raised to 0.5 ms (was 0.50 ms, now 0.50 ms, timed waits fine, timers fire 520 us late)
+2459: [src/HostCpu.cpp:220 operator()] host CPU 12th Gen Intel(R) Core(TM) i9-12900HK: has SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, POPCNT, LZCNT, BMI1, BMI2, MOVBE, CMPXCHG16B, LAHF/SAHF, AVX, AVX2, FMA, F16C, AES, PCLMULQDQ, RDRAND, RDSEED, ADX, SHA, CLFLUSHOPT, CLWB, RDPID, XSAVEOPT, XSAVEC, PREFETCHW, OS AVX state (XCR0); lacks SSE4A, CLZERO
+2459: PHASE main before OpenVulkanTestDevice
+2459: [src/VulkanDevice.cpp:1507 VulkanDevice] VulkanDevice constructor window=0000000000000000
+2459: [src/VulkanDevice.cpp:1518 VulkanDevice] Vulkan loader loaded library=00007ffcd7200000
+2459: [Vulkan Loader] LAYER:          Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_56A0&SUBSYS_15131EF7&REV_08\6&17c17d80&0&00080008
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 2 - DISPLAY\INTC_HECI_2\7&2D5DEFA2&0&UID257042
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 2 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 3 - DISPLAY\INTC_CTA\7&2D5DEFA2&0&UID26041
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 3 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 4 - DISPLAY\MTKFFFF\7&2D5DEFA2&0&UID4160
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 5 - DISPLAY\IPS3150\7&2D5DEFA2&0&UID41010
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 5 is not SoftwareComponent skipping
+2459: [Vulkan Loader] LAYER:          windows_get_device_registry_files: found no registry files
+2459: [Vulkan Loader] INFO | LAYER:   Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+2459: [Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files (x86)\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+2459: [Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files (x86)\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+2459: [Vulkan Loader] LAYER:          Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_56A0&SUBSYS_15131EF7&REV_08\6&17c17d80&0&00080008
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 2 - DISPLAY\INTC_HECI_2\7&2D5DEFA2&0&UID257042
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 2 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 3 - DISPLAY\INTC_CTA\7&2D5DEFA2&0&UID26041
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 3 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 4 - DISPLAY\MTKFFFF\7&2D5DEFA2&0&UID4160
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+2459: [Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 5 - DISPLAY\IPS3150\7&2D5DEFA2&0&UID41010
+2459: [Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 5 is not SoftwareComponent skipping
+2459: [Vulkan Loader] LAYER:          windows_get_device_registry_files: found no registry files
+2459: [Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files\Rockstar Games\Social Club\SocialClubVulkanLayer.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers"
+2459: [Vulkan Loader] WARNING | LAYER: env var 'VK_INSTANCE_LAYERS' defined and adding layers "VK_LAYER_KHRONOS_validation"
+2459: [Vulkan Loader] ERROR | LAYER:  Layer "VK_LAYER_KHRONOS_validation" was not found but was requested by env var VK_INSTANCE_LAYERS!
+2459: [Vulkan Loader] WARNING | LAYER: env var 'VK_INSTANCE_LAYERS' defined and adding layers "VK_LAYER_KHRONOS_validation"
+2459: [Vulkan Loader] ERROR | LAYER:  Layer "VK_LAYER_KHRONOS_validation" was not found but was requested by env var VK_INSTANCE_LAYERS!
+2459: [Vulkan Loader] LAYER:          vkCreateInstance layer callstack setup to:
+2459: [Vulkan Loader] LAYER:             <Application>
+2459: [Vulkan Loader] LAYER:               ||
+2459: [Vulkan Loader] LAYER:             <Loader>
+2459: [Vulkan Loader] LAYER:               ||
+2459: [Vulkan Loader] LAYER:             <Drivers>
+2459: [src/VulkanDevice.cpp:1562 VulkanDevice] Vulkan instance created instance=0000000001089ad0
+2459: [src/VulkanDevice.cpp:1573 VulkanDevice] Physical device count=1
+2459: [src/VulkanDevice.cpp:1610 VulkanDevice] Physical device candidate=000000fc02bfbe50 name=Intel(R) Arc(TM) A770 Graphics api=0x404167 type=2
+2459: [src/VulkanDevice.cpp:1668 VulkanDevice] Physical device selected physical=000000fc02bfbe50 queueFamily=0
+2459: [src/VulkanDevice.cpp:1690 VulkanDevice] Selected GPU name=Intel(R) Arc(TM) A770 Graphics vendor=0x8086 device=0x56a0 driverVersion=1663959 subgroup=32
+2459: [src/VulkanDevice.cpp:1692 VulkanDevice] Memory heap 0 size=16258.0 MiB flags=0x1
+2459: [src/VulkanDevice.cpp:1692 VulkanDevice] Memory heap 1 size=16270.1 MiB flags=0x0
+2459: [src/VulkanDevice.cpp:1693 VulkanDevice] Memory type 0 heap=0 flags=0x1
+2459: [src/VulkanDevice.cpp:1693 VulkanDevice] Memory type 1 heap=1 flags=0x6
+2459: [src/VulkanDevice.cpp:1693 VulkanDevice] Memory type 2 heap=1 flags=0xe
+2459: [src/VulkanDevice.cpp:1693 VulkanDevice] Memory type 3 heap=0 flags=0x7
+2459: [src/VulkanDevice.cpp:1716 VulkanDevice] Pixel interpolation driver=5 hostInterpolationFirst=0
+2459: [src/VulkanDevice.cpp:1718 VulkanDevice] Wave LDS barriers driver=5 version=0x001963d7 subgroupControlBarriers=1
+2459: [gpu] largest sample location grids (vkGetPhysicalDeviceMultisamplePropertiesEXT): 2 samples 1x1, 4 samples 1x1, 8 samples 1x1; maxSampleLocationGridSize for every count 1x1
+2459: [src/VulkanDevice.cpp:2246 VulkanDevice] Vulkan features tessellationAvailable=1 mesh=1 depthClip=1 depthRangeUnrestricted=0 pipelineLibrary=1
+2459: [src/VulkanDevice.cpp:2542 VulkanDevice] Wave32 programs run on subgroups of 32: compute 1, mesh 1, pixel 0
+2459: [src/VulkanDevice.cpp:2546 VulkanDevice] single-wave wave64 compute spans full subgroups: 1, of any size: 0
+2459: [Vulkan Loader] DRIVER:         vkCreateDevice layer callstack setup to:
+2459: [Vulkan Loader] DRIVER:            <Application>
+2459: [Vulkan Loader] DRIVER:              ||
+2459: [Vulkan Loader] DRIVER:            <Loader>
+2459: [Vulkan Loader] DRIVER:              ||
+2459: [Vulkan Loader] DRIVER:            <Device>
+2459: [Vulkan Loader] DRIVER:                Using "Intel(R) Arc(TM) A770 Graphics" with driver: "C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igvk64.dll"
+2459: [src/VulkanDevice.cpp:2795 VulkanDevice] Vulkan device ready device=000000fc02c8d648 queue=000000fc05210938 family=0
+2459: [write-watch] host imports of write-watched memory keep the write watch: yes (4096 of 4096 scratch pages reported written at the import, 0 by its 4-byte settle read, 0 after it, 0 after a full GPU read, 0 after a second, 0 after a GPU write, 1 after a CPU store); direct host imports of private memory are settled and stay watched, separate shared aliases retain guest write tracking
+2459: [float-controls] f32 denormal flush: hardware (0 of 5472 probe results differ from the emulated flush, 31 ms)
+2459: [float-controls] f32 denormal preserve: requested (0 of 256 probe results on normal values differ from the default mode by more than the Vulkan precision bounds, 2 ms)
+2459: [float-controls] f16 to f32 NaN results: emulated (3066 of 262144 probe results differ, first 0xd9a47c01: 0x7f802000 emulated, 0x7fc02000 native); f32 to f16 NaN results: native (0 of 220032 probe results differ) (25 ms)
+2459: [float-controls] f16 NaN results with IEEE_MODE clear: selected (414 of 2048 probe results differ from the selected NaN, 4 ms)
+2459: PHASE main after OpenVulkanTestDevice
+2459: PHASE main after capability checks
+2459: PHASE DrawReference entry wave=64 cull=0x0 wait=1
+2459: PHASE DrawReference before device.Draw
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 stages=0 flags=0x800 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 result=0
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 stages=3 flags=0x800 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 result=0
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 stages=1 flags=0x800 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 result=0
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 stages=0 flags=0x800 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 result=0
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:303 stages=0 flags=0x0 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:303 result=0
+2459: PHASE API before vkCmdDrawIndexed site=Draw.cpp:2622
+2459: PHASE API after vkCmdDrawIndexed site=Draw.cpp:2622
+2459: PHASE DrawReference after device.Draw
+2459: PHASE DrawReference before device.WaitIdle
+2459: PHASE DrawReference after device.WaitIdle
+2459: PHASE DrawThroughGeometry entry wave=64 cull=0x0 wait=1
+2459: PHASE DrawThroughGeometry before device.Draw
+2459: PHASE API before vkCreateGraphicsPipelines site=Pipeline.cpp:1155 stages=4 flags=0x0 discard=1
+2459: PHASE API after vkCreateGraphicsPipelines site=Pipeline.cpp:1155 result=0
+2459: PHASE API before vkCmdDrawIndexed site=Draw.cpp:2622
+2459: PHASE API after vkCmdDrawIndexed site=Draw.cpp:2622
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 stages=1 flags=0x800 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:253 result=0
+2459: PHASE API before vkCreateGraphicsPipelines site=PipelineLibrary.cpp:303 stages=0 flags=0x0 discard=0
+2459: PHASE API after vkCreateGraphicsPipelines site=PipelineLibrary.cpp:303 result=0
+2459: PHASE API before vkCmdDrawMeshTasksEXT diagnostic-one-group
+1/1 Test #2459: agc_driver_tessellation_geometry ...Exit code 0xc0000409***Exception:   0.37 sec
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.88 sec
+
+The following tests FAILED:
+	2459 - agc_driver_tessellation_geometry (Exit code 0xc0000409)
+Errors while running CTest
+Output from these tests are in: C:/Users/Alexo/.codex/visualizations/2026/11/26/01a2189a-5a66-70c2-8f6a-84be2575a348/ac1128-b/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.
+== archived-direct-1 finished 12/06/2026 15:46:38 exit=8 ==
