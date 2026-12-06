@@ -27,7 +27,7 @@ The original report records five failures in five runs of the affected fixture a
 | --- | --- | --- |
 | Historical crash observations and paired QA results | Six diagnostic process terminations on the Arc A770. The archived debugger recorded the module, exception, and fast-fail subcode above. | [Redacted crash summary](evidence/crash-summary.md). The repository owner retains the original observations and paired results. |
 | A770 comparison and basic Vulkan triangle control | Other mesh tests and ordinary tessellation passed. A separate triangle on the same GPU, driver, and Windows build passed all five pixel checks. | [Passing control results](evidence/passing-controls.json). The repository owner retains the original records. |
-| AnyPS5 fixture ZIP and build completion receipt | The ZIP uses the AnyPS5 synthetic fixture. Its build completed successfully on 4 December 2026 at 13:57 UTC. | [Build receipt](evidence/anyps5-zip-build-receipt.json). The repository owner retains the original ZIP and receipt. |
+| AnyPS5 fixture ZIP and build completion receipt | The ZIP uses the AnyPS5 synthetic fixture. Its build completed successfully on 4 December 2026 at 13:57 UTC. | [ZIP](evidence/Intel-1637-project-fixture-evidence.zip), [SHA-256](evidence/Intel-1637-project-fixture-evidence.zip.sha256), and [build receipt](evidence/anyps5-zip-build-receipt.json). The owner retains the local originals. |
 | Intel's request for sample code and reproduction details | The request is open in the Graphics support case. | [Intel Graphics #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637#issuecomment-7393265853) |
 
 ## Private access for the engineer
@@ -46,3 +46,22 @@ The original report records five failures in five runs of the affected fixture a
 ## Triage request
 
 Can the driver team investigate the recorded module, exception, and fast-fail subcode with Intel’s driver symbols? Please advise which crash metadata, supported driver versions, and Windows builds would be most useful, and how to provide those diagnostics privately. Intel’s request for sample code and reproduction details remains open. [Intel’s reply on #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637#issuecomment-7393265853)
+
+## Download and verify the AnyPS5 fixture ZIP
+
+- [AnyPS5 fixture ZIP](evidence/Intel-1637-project-fixture-evidence.zip). Open its GitHub file page and use **Download raw file**.
+- [SHA-256 checksum](evidence/Intel-1637-project-fixture-evidence.zip.sha256).
+
+The archive is 82,019 bytes. Its SHA-256 is given below.
+
+~~~text
+66E99B4C019BC871FCC28F4B8A9BECDBD11171ECBF2669E314D48FCBC952573C
+~~~
+
+Run the following in the download folder and compare the resulting hash.
+
+~~~powershell
+Get-FileHash -LiteralPath '.\Intel-1637-project-fixture-evidence.zip' -Algorithm SHA256
+~~~
+
+The AnyPS5 ZIP built successfully. A crash run from that build and the standalone Vulkan sample remain pending.
