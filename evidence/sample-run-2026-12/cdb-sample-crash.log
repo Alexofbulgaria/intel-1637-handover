@@ -1,0 +1,193 @@
+Opened log file 'E:\qa-anyps5\runs\sample-crash-final-cdb.log'
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   EnableRedirectToV8JsProvider : false
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.000 seconds
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 30
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+
+Microsoft (R) Windows Debugger Version 10.0.26100.7705 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+CommandLine: E:\qa-anyps5\intel-1637-handover\sample\build\intel1637_mesh_crash.exe E:\qa-anyps5\intel-1637-handover\evidence\spirv-dump-2026-12\wave64-direct 1
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*
+Symbol search path is: srv*
+Executable search path is: 
+
++------------------------------------------------------------------------+
+| This target supports Hardware-enforced Stack Protection. A HW based    |
+| "Shadow Stack" may be available to assist in debugging and analysis.   |
+| See aka.ms/userhsp for more info.                                      |
+|                                                                        |
+| dps @ssp                                                               |
+|                                                                        |
++------------------------------------------------------------------------+
+
+ModLoad: 00007ff6`e26a0000 00007ff6`e26b4000   image00007ff6`e26a0000
+ModLoad: 00007ffd`600f0000 00007ffd`6035d000   ntdll.dll
+ModLoad: 00007ffd`5ee20000 00007ffd`5eeeb000   C:\WINDOWS\System32\KERNEL32.DLL
+ModLoad: 00007ffd`5d540000 00007ffd`5d947000   C:\WINDOWS\System32\KERNELBASE.dll
+ModLoad: 00007ffc`bfc60000 00007ffc`bfd3b000   C:\Program Files\Bitdefender\Bitdefender Security\bdhkm\dlls_268279035625032704\bdhkm64.dll
+ModLoad: 00007ffc`bf9e0000 00007ffc`bfbce000   C:\Program Files\Bitdefender\Bitdefender Security\atcuf\dlls_268665222008474816\atcuf64.dll
+ModLoad: 00007ffd`5d950000 00007ffd`5da9c000   C:\WINDOWS\System32\ucrtbase.dll
+ModLoad: 00007ffc`dcd30000 00007ffc`dcd5a000   C:\msys64\ucrt64\bin\libgcc_s_seh-1.dll
+ModLoad: 00007ffb`e1ae0000 00007ffb`e1d6e000   C:\msys64\ucrt64\bin\libstdc++-6.dll
+ModLoad: 00007ffc`d7200000 00007ffc`d73b0000   C:\WINDOWS\SYSTEM32\vulkan-1.dll
+ModLoad: 00007ffd`5eef0000 00007ffd`5efac000   C:\WINDOWS\System32\ADVAPI32.dll
+ModLoad: 00007ffd`5fec0000 00007ffd`5ff69000   C:\WINDOWS\System32\msvcrt.dll
+ModLoad: 00007ffd`60000000 00007ffd`600a8000   C:\WINDOWS\System32\sechost.dll
+ModLoad: 00007ffd`5fda0000 00007ffd`5feb8000   C:\WINDOWS\System32\RPCRT4.dll
+ModLoad: 00007ffd`0a2f0000 00007ffd`0a307000   C:\msys64\ucrt64\bin\libwinpthread-1.dll
+ModLoad: 00007ffd`5ce30000 00007ffd`5ce82000   C:\WINDOWS\SYSTEM32\CFGMGR32.dll
+ModLoad: 00007ffd`5c6d0000 00007ffd`5c6dc000   C:\WINDOWS\SYSTEM32\CRYPTBASE.DLL
+ModLoad: 00007ffd`5dc10000 00007ffd`5dcbc000   C:\WINDOWS\System32\bcryptPrimitives.dll
+ModLoad: 00007ffd`5f820000 00007ffd`5f84b000   C:\WINDOWS\System32\gdi32.dll
+ModLoad: 00007ffd`5dab0000 00007ffd`5dad7000   C:\WINDOWS\System32\win32u.dll
+ModLoad: 00007ffd`5dae0000 00007ffd`5dc09000   C:\WINDOWS\System32\gdi32full.dll
+ModLoad: 00007ffd`5d490000 00007ffd`5d533000   C:\WINDOWS\System32\msvcp_win.dll
+ModLoad: 00007ffd`5e210000 00007ffd`5e3ef000   C:\WINDOWS\System32\USER32.dll
+ModLoad: 00007ffd`5efd0000 00007ffd`5f001000   C:\WINDOWS\System32\IMM32.DLL
+ModLoad: 00007ffd`5a3b0000 00007ffd`5a4f1000   C:\WINDOWS\system32\dxgi.dll
+ModLoad: 00007ffd`5d0c0000 00007ffd`5d11e000   C:\WINDOWS\SYSTEM32\powrprof.dll
+ModLoad: 00007ffd`5d0a0000 00007ffd`5d0b5000   C:\WINDOWS\SYSTEM32\UMPDC.dll
+ModLoad: 00007ffd`578f0000 00007ffd`5790d000   C:\WINDOWS\SYSTEM32\windows.staterepositorycore.dll
+[Vulkan Loader] LAYER:          Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers
+ModLoad: 00007ffd`5a570000 00007ffd`5a5ba000   C:\WINDOWS\SYSTEM32\dxcore.dll
+ModLoad: 00007ffd`5d270000 00007ffd`5d3ee000   C:\WINDOWS\System32\CRYPT32.dll
+ModLoad: 00007ffd`5ceb0000 00007ffd`5ceba000   C:\WINDOWS\SYSTEM32\DPAPI.DLL
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_56A0&SUBSYS_15131EF7&REV_08\6&17c17d80&0&00080008
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 2 - DISPLAY\INTC_HECI_2\7&2D5DEFA2&0&UID257042
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 2 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 3 - DISPLAY\INTC_CTA\7&2D5DEFA2&0&UID26041
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 3 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 4 - DISPLAY\MTKFFFF\7&2D5DEFA2&0&UID4160
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 5 - DISPLAY\IPS3150\7&2D5DEFA2&0&UID41010
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 5 is not SoftwareComponent skipping
+[Vulkan Loader] LAYER:          windows_get_device_registry_files: found no registry files
+[Vulkan Loader] INFO | LAYER:   Located json file "C:\ProgramData\obs-studio-hook\obs-vulkan64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+[Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files (x86)\Steam\SteamOverlayVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+[Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files (x86)\Steam\SteamFossilizeVulkanLayer64.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ImplicitLayers"
+[Vulkan Loader] LAYER:          Searching for explicit layer manifest files
+[Vulkan Loader] LAYER:             In following locations:
+[Vulkan Loader] LAYER:                C:/msys64/ucrt64/bin
+[Vulkan Loader] LAYER:             Found the following files:
+[Vulkan Loader] LAYER:                C:/msys64/ucrt64/bin\VkLayer_khronos_validation.json
+[Vulkan Loader] LAYER:          Checking for Layer Manifest files in Registry at HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: opening device PCI\VEN_8086&DEV_56A0&SUBSYS_15131EF7&REV_08\6&17c17d80&0&00080008
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 2 - DISPLAY\INTC_HECI_2\7&2D5DEFA2&0&UID257042
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 2 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 3 - DISPLAY\INTC_CTA\7&2D5DEFA2&0&UID26041
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 3 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 4 - DISPLAY\MTKFFFF\7&2D5DEFA2&0&UID4160
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 4 is not SoftwareComponent skipping
+[Vulkan Loader] INFO | LAYER:   windows_get_device_registry_files: Opening child device 5 - DISPLAY\IPS3150\7&2D5DEFA2&0&UID41010
+[Vulkan Loader] DEBUG | LAYER:  windows_get_device_registry_files: GUID for 5 is not SoftwareComponent skipping
+[Vulkan Loader] LAYER:          windows_get_device_registry_files: found no registry files
+[Vulkan Loader] INFO | LAYER:   Located json file "C:\Program Files\Rockstar Games\Social Club\SocialClubVulkanLayer.json" from registry "HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\Vulkan\ExplicitLayers"
+ModLoad: 00007ffd`5a910000 00007ffd`5a924000   C:\WINDOWS\SYSTEM32\resourcepolicyclient.dll
+ModLoad: 00007ffd`568d0000 00007ffd`56930000   C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+ModLoad: 00007ffd`5f280000 00007ffd`5f624000   C:\WINDOWS\System32\combase.dll
+ModLoad: 00007ffd`5bec0000 00007ffd`5bedb000   C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+ModLoad: 00007ffb`fca40000 00007ffb`fe61f000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igvk64.dll
+ModLoad: 00007ffd`5df10000 00007ffd`5e0a9000   C:\WINDOWS\System32\ole32.dll
+ModLoad: 00007ffd`5e500000 00007ffd`5eccc000   C:\WINDOWS\System32\SHELL32.dll
+ModLoad: 00007ffd`5dea0000 00007ffd`5df08000   C:\WINDOWS\System32\SHLWAPI.dll
+ModLoad: 00007ffd`5dd90000 00007ffd`5de6a000   C:\WINDOWS\System32\OLEAUT32.dll
+ModLoad: 00007ffd`51cd0000 00007ffd`51cf4000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igc64.dll
+[Vulkan Loader] WARNING | LAYER: env var 'VK_INSTANCE_LAYERS' defined and adding layers "VK_LAYER_LUNARG_api_dump"
+[Vulkan Loader] ERROR | LAYER:  Layer "VK_LAYER_LUNARG_api_dump" was not found but was requested by env var VK_INSTANCE_LAYERS!
+[Vulkan Loader] WARNING | LAYER: env var 'VK_INSTANCE_LAYERS' defined and adding layers "VK_LAYER_LUNARG_api_dump"
+[Vulkan Loader] ERROR | LAYER:  Layer "VK_LAYER_LUNARG_api_dump" was not found but was requested by env var VK_INSTANCE_LAYERS!
+[Vulkan Loader] LAYER:          vkCreateInstance layer callstack setup to:
+[Vulkan Loader] LAYER:             <Application>
+[Vulkan Loader] LAYER:               ||
+[Vulkan Loader] LAYER:             <Loader>
+[Vulkan Loader] LAYER:               ||
+[Vulkan Loader] LAYER:             <Drivers>
+ModLoad: 00007ffd`473d0000 00007ffd`473db000   C:\WINDOWS\system32\version.dll
+ModLoad: 00007ffd`51030000 00007ffd`510e1000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmm2_64.dll
+ModLoad: 00007ffd`50a90000 00007ffd`50e33000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmm64.dll
+ModLoad: 00007ffd`50a60000 00007ffd`50a8a000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmmstaging_64.dll
+ModLoad: 00007ffd`51030000 00007ffd`510e1000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmm2_64.dll
+ModLoad: 00007ffd`50a90000 00007ffd`50e33000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmm64.dll
+ModLoad: 00007ffd`50a60000 00007ffd`50a8a000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdgmmstaging_64.dll
+ModLoad: 00007ffd`5ac60000 00007ffd`5b524000   C:\WINDOWS\SYSTEM32\windows.storage.dll
+ModLoad: 00007ffd`5e0b0000 00007ffd`5e1a8000   C:\WINDOWS\System32\SHCORE.dll
+ModLoad: 00007ffd`5d180000 00007ffd`5d1a9000   C:\WINDOWS\SYSTEM32\profapi.dll
+ModLoad: 00007ffd`50090000 00007ffd`500da000   C:\WINDOWS\SYSTEM32\ControlLib.dll
+ModLoad: 00007ffd`2d1f0000 00007ffd`2d2a8000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\IntelControlLib.dll
+ModLoad: 00007ffd`58bd0000 00007ffd`58e2f000   C:\WINDOWS\SYSTEM32\d3d11.dll
+ModLoad: 00007ffc`6ba20000 00007ffc`6bbda000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igvkMedia64.dll
+ModLoad: 00007ffd`36b60000 00007ffd`383a3000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igddxvacommon64.dll
+ModLoad: 00007ffd`323d0000 00007ffd`35f16000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\media_bin_64.dll
+ModLoad: 00007ffd`317d0000 00007ffd`317f7000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igdinfo64.dll
+[Vulkan Loader] DRIVER:         vkCreateDevice layer callstack setup to:
+[Vulkan Loader] DRIVER:            <Application>
+[Vulkan Loader] DRIVER:              ||
+[Vulkan Loader] DRIVER:            <Loader>
+[Vulkan Loader] DRIVER:              ||
+[Vulkan Loader] DRIVER:            <Device>
+[Vulkan Loader] DRIVER:                Using "Intel(R) Arc(TM) A770 Graphics" with driver: "C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igvk64.dll"
+ModLoad: 00007ffd`4abe0000 00007ffd`4fcc9000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\igc-default64.dll
+ModLoad: 00007ffd`5a520000 00007ffd`5a54e000   C:\WINDOWS\system32\dwmapi.dll
+ModLoad: 00007ffd`48a20000 00007ffd`48dab000   C:\WINDOWS\System32\DriverStore\FileRepository\iigd_dch_d.inf_amd64_c97642900856f9fd\iga64.dll
+(e4f8.104b8): Security check failure or stack buffer overrun - code c0000409 (!!! second chance !!!)
+Subcode: 0x2 FAST_FAIL_STACK_COOKIE_CHECK_FAILURE 
+igvk64!ctlClose+0x2af215:
+00007ffb`fd058fd5 cd29            int     29h
+0:000> g; .exr -1; kv; q
+WARNING: Continuing a non-continuable exception
+(e4f8.104b8): Security check failure or stack buffer overrun - code c0000409 (!!! second chance !!!)
+Subcode: 0x2 FAST_FAIL_STACK_COOKIE_CHECK_FAILURE 
+ExceptionAddress: 00007ffbfd058fd5 (igvk64!ctlClose+0x00000000002af215)
+   ExceptionCode: c0000409 (Security check failure or stack buffer overrun)
+  ExceptionFlags: 00000001
+NumberParameters: 1
+   Parameter[0]: 0000000000000002
+Subcode: 0x2 FAST_FAIL_STACK_COOKIE_CHECK_FAILURE 
+Child-SP          RetAddr               : Args to Child                                                           : Call Site
+000000f4`015feae8 00007ffb`fd2a4a35     : ffffffff`ffffffff 00000263`5ccd4520 00000000`00000001 00000000`00000001 : igvk64!ctlClose+0x2af215
+000000f4`015feaf0 00000000`00000000     : 00000000`00000000 00000000`00000000 00007ffb`fd239f00 000000f4`015feb40 : igvk64!vk_icdNegotiateLoaderICDInterfaceVersion+0x216415
+quit:
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\Visualizers\winrt.natvis'

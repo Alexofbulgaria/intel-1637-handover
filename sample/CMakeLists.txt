@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(intel1637_mesh_crash CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(Vulkan REQUIRED)
+add_executable(intel1637_mesh_crash intel1637_mesh_crash.cpp)
+target_link_libraries(intel1637_mesh_crash PRIVATE Vulkan::Vulkan)
