@@ -53,6 +53,16 @@ The elevated loader probe explains the earlier missing layer. The original archi
 
 Can the driver team investigate the recorded module, exception, and fast-fail subcode with Intel’s driver symbols? Please advise which crash metadata, supported driver versions, and Windows builds would be most useful, and how to provide those diagnostics privately. Intel’s request for sample code and reproduction details remains open. [Intel’s reply on #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637#issuecomment-7393265853)
 
+## Download the validation-active CDB capture
+
+The capture files are release assets in this private repository. Sign in with an account that has repository access.
+
+- [Validation-active CDB log](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/cdb-direct-layered.log), 21,343 bytes.
+- [Matching full dump](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/intel1637-direct-layered.dmp), 485,351,395 bytes.
+- [SHA-256 checksums](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/SHA256SUMS.txt) for both files.
+
+The execution record records the matching crash signature and full checksums. [Execution record](evidence/execution-record-20261207.md)
+
 ## Download and verify the AnyPS5 fixture ZIP
 
 - [AnyPS5 fixture ZIP](evidence/Intel-1637-project-fixture-evidence.zip). Open its GitHub file page and use **Download raw file**.

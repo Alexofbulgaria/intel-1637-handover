@@ -35,7 +35,7 @@ The owner marked Slot A complete on 7 December 2026 after the archived debugger 
 
 The saved log and dump checksum were independently checked during this update. The owner additionally reports the console's four environment variables were present, validation version 1.4.363, matching archived debugger command and binary, and phase markers with flags `0x800` at sites 253/303 only. Those console phase markers and the environment echo are preserved here as the owner's stream review. The saved log's scan returned zero `PipelineLibrary.cpp:333` lines.
 
-The owner retains the new full dump under `E:\qa-anyps5\dumps`. Its SHA-256 is given below.
+The full dump is available in the private capture release. The owner also retains the local original. Its SHA-256 is given below.
 
 ```text
 4AD53FAFDA9123170A4EB11F8AA7ACDBAB28D35BF1FA9621EC5840260C3C2A5F
@@ -48,6 +48,16 @@ The saved debugger log SHA-256 is given below.
 ```
 
 This completes Slot A's archived-runtime debugger reproduction with validation active. The separate ZIP-started build's execution provenance and the standalone Vulkan sample remain open.
+
+## Download the validation-active capture
+
+| File | Size in bytes | Private download |
+| --- | --- | --- |
+| `cdb-direct-layered.log` | 21,343 | [Download log](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/cdb-direct-layered.log) |
+| `intel1637-direct-layered.dmp` | 485,351,395 | [Download full dump](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/intel1637-direct-layered.dmp) |
+| `SHA256SUMS.txt` | SHA-256 entries for both files | [Download checksums](https://github.com/Alexofbulgaria/intel-1637-handover/releases/download/capture-20261207-slot-a/SHA256SUMS.txt) |
+
+The files are attached to the private repository's [Slot A capture release](https://github.com/Alexofbulgaria/intel-1637-handover/releases/tag/capture-20261207-slot-a). Access follows the repository's permissions. The log and dump preserve the uploaded originals. Their SHA-256 values match the values recorded in the Slot A section.
 
 ## Environment and provenance
 
