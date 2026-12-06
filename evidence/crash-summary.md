@@ -16,30 +16,11 @@ The original stock fixture crashed in five of five runs. A separate diagnostic c
 | Windows build | 26300.10075 |
 | AnyPS5 source revision | `69d574e9a2ccefb0472df87d61f1631f94039306` |
 
-## Validation-active follow-up reported on 7 December 2026
+## Validation-active follow-up on 7 December 2026
 
-The repository owner reports six follow-up crashes on the Arc A770 with Intel graphics driver `32.0.101.9175`. All six runs had Khronos validation active and zero `VUID-` messages.
+The six local layered logs confirm 6/6 crashes, instance and device validation active, and zero VUIDs. Six earlier unlayered runs also terminated with `0xc0000409`. The owner reports validation 1.4.363 and restoration of the original environment. The debugger capture matches archived RVA `0x618fd5` with fast-fail subcode 2. Current hashes match all seven archived runtime files, and the full dump checksum has been verified.
 
-| Check | Reported result |
-| --- | --- |
-| Run count | 6/6 crashes, comprising three indirect and three direct diagnostic runs |
-| Instance validation | Loader output confirmed insertion of `VK_LAYER_KHRONOS_validation` |
-| Device validation | Loader output confirmed insertion of `VK_LAYER_KHRONOS_validation` on the device call stack |
-| Validation diagnostics | Zero `VUID-` messages across all six logs |
-| Termination | Each run exited with `0xc0000409` after the before-call marker. The corresponding after-call marker was absent. |
-| Driver | `igvk64.dll` on the Arc A770, driver `32.0.101.9175` |
-
-### Earlier missing-layer explanation
-
-The earlier loader output explicitly reported elevated permissions, ignored layer search-path environment variables, and failure to find `VK_LAYER_KHRONOS_validation`. This explains the missing layer in those elevated attempts. Khronos documents that the Vulkan loader ignores user-defined layer search paths for elevated applications. [Khronos loader documentation](https://github.com/KhronosGroup/Vulkan-Loader/blob/main/docs/LoaderLayerInterface.md#exception-for-elevated-privileges)
-
-The six follow-up logs confirmed layer insertion at both levels and the continuing process termination. The reported PowerShell pattern-array paste error affected the verification search.
-
-### Record provenance
-
-This follow-up records the owner's log review supplied on 7 December 2026. Raw rerun logs, the exact tested build identity, its relationship to the ZIP-started build, the rerun Windows build, and the validation-layer version remain to be attached or recorded. The historical environment above belongs to the original investigation.
-
-The driver crash's underlying cause and the exact Arc shader module's independent validity remain open.
+The elevated loader probe explains the earlier missing layer. The original archived process's privilege level remains an inference. The execution record includes the evidence table, complete runtime and dump checksums, log checksums, and verification provenance. [Execution record](execution-record-20261207.md)
 
 ## Evidence limits
 
