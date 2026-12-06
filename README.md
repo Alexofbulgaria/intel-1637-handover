@@ -17,7 +17,7 @@ The original report records five failures in five runs of the affected fixture a
 
 ## Validation-active follow-up on 7 December 2026
 
-The six local layered logs confirm 6/6 crashes, instance and device validation active, and zero VUIDs. Six earlier unlayered runs also terminated with `0xc0000409`. The owner reports validation 1.4.363 and restoration of the original environment. The debugger capture matches archived RVA `0x618fd5` with fast-fail subcode 2. Current hashes match all seven archived runtime files, and the full dump checksum has been verified.
+The six local layered logs confirm 6/6 crashes, instance and device validation active, and zero VUIDs. Six earlier unlayered runs also terminated with `0xc0000409`. The owner reports validation 1.4.363 and restoration of the original environment. The subsequent validation-active CDB capture matches archived RVA `0x618fd5`, subcode 2, and the export-symbol frames. Slot A is complete. Its saved log and full dump SHA-256 have been independently checked. Current hashes match all seven archived runtime files, and the full dump checksum has been verified.
 
 The elevated loader probe explains the earlier missing layer. The original archived process's privilege level remains an inference. The execution record includes the evidence table, complete runtime and dump checksums, log checksums, and verification provenance. [Execution record](evidence/execution-record-20261207.md)
 

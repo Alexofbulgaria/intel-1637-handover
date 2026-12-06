@@ -7,13 +7,47 @@
 | Layered indirect diagnostic | 3/3 | Instance and device validation active, zero VUIDs. Owner reports version 1.4.363. | `0xc0000409` before the mesh draw returned |
 | Layered direct diagnostic | 3/3 | Instance and device validation active, zero VUIDs. Owner reports version 1.4.363. | `0xc0000409` before the mesh draw returned |
 | Earlier unlayered diagnostic | 6/6 | Khronos layer missing in these elevated attempts | Same process termination, `0xc0000409` |
-| CDB capture | 1 | Owner reports validation inactive | `igvk64.dll+0x618fd5`, fast-fail subcode 2 |
+| Earlier CDB capture | 1 | Owner reports validation inactive | `igvk64.dll+0x618fd5`, fast-fail subcode 2 |
+| Validation-active CDB capture | 1 | Instance and device validation active, zero VUIDs | Archived RVA, subcode and frames match. Slot A complete. |
 | Archived runtime identity | 7 files checked | SHA-256 comparison with archived runtime manifest | All seven hashes match |
 | Full dump | 443,458,591 bytes | Checksum verified, original held locally | `intel1637-direct.dmp` |
 
 The failure occurs with Khronos validation active and inactive in these tested configurations. The six layered logs contain both instance-layer and device-layer insertion messages, zero `VUID-` lines, a before-mesh-draw marker, and the `0xc0000409` exit. A targeted check found zero after-mesh-draw markers.
 
 The debugger capture records the same module-relative address as the archived investigation. The module load base and exception address yield RVA `0x618fd5`. The debugger explicitly records `FAST_FAIL_STACK_COOKIE_CHECK_FAILURE`, subcode `0x2`.
+
+## Validation-active debugger capture — Slot A complete
+
+The owner marked Slot A complete on 7 December 2026 after the archived debugger configuration was reproduced with Khronos validation active. The locally saved `cdb-direct-layered.log` confirms the following signature and layer checks.
+
+| Check | Result |
+| --- | --- |
+| Instance and device layers | `VK_LAYER_KHRONOS_validation` inserted at both levels |
+| Validation DLL | Loaded from the MSYS2 installation |
+| VUID messages | Zero |
+| OBS lines | Zero |
+| Shader disk cache lines | Zero |
+| Exception | `c0000409`, fast-fail subcode 2 |
+| Module-relative exception address | `igvk64.dll+0x618fd5`, matching the archived RVA |
+| Export-symbol frames | `ctlClose+0x2af215` and `vk_icdNegotiateLoaderICDInterfaceVersion+0x216415` |
+| Driver version and timestamp | `32.0.101.9175`, timestamp `6AEADD00` |
+| Full dump | `intel1637-direct-layered.dmp`, 485,351,395 bytes |
+
+The saved log and dump checksum were independently checked during this update. The owner additionally reports the console's four environment variables were present, validation version 1.4.363, matching archived debugger command and binary, and phase markers with flags `0x800` at sites 253/303 only. Those console phase markers and the environment echo are preserved here as the owner's stream review. The saved log's scan returned zero `PipelineLibrary.cpp:333` lines.
+
+The owner retains the new full dump under `E:\qa-anyps5\dumps`. Its SHA-256 is given below.
+
+```text
+4AD53FAFDA9123170A4EB11F8AA7ACDBAB28D35BF1FA9621EC5840260C3C2A5F
+```
+
+The saved debugger log SHA-256 is given below.
+
+```text
+752A2AA45D80A89639388938BB04D3AEB6B2E474CACD3DBDE0C594632F911472
+```
+
+This completes Slot A's archived-runtime debugger reproduction with validation active. The separate ZIP-started build's execution provenance and the standalone Vulkan sample remain open.
 
 ## Environment and provenance
 
