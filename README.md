@@ -1,6 +1,6 @@
 # Intel #1637 triage handover
 
-This private handover records an Intel Arc A770 driver crash observed during AnyPS5 QA. An Intel security assessment and an independent run from the archived build remain open.
+This private handover records an Intel Arc A770 driver crash observed during AnyPS5 QA. The evidence inventory includes the original investigation and the owner's validation-active follow-up reported on 7 December 2026.
 
 ## Recorded observation
 
@@ -14,6 +14,31 @@ This private handover records an Intel Arc A770 driver crash observed during Any
 | Failure | Process termination in `igvk64.dll` with `0xc0000409`, fast-fail subcode 2 (`FAST_FAIL_STACK_COOKIE_CHECK_FAILURE`) |
 
 The original report records five failures in five runs of the affected fixture and five passes in five runs of the ordinary tessellation comparison. A separate paired diagnostic comparison recorded six application process terminations on the Arc A770, three in each variant. Khronos validation 1.4.363 logged zero Vulkan validation rule identifiers (VUIDs) in those six runs. Independent validation of the exact Arc shader module is still pending. The root cause, impact, and behavior on retail Windows or other driver versions remain unverified. [Intel tracker #1637](https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/1637)
+
+## Validation-active follow-up reported on 7 December 2026
+
+The repository owner reports six follow-up crashes on the Arc A770 with Intel graphics driver `32.0.101.9175`. All six runs had Khronos validation active and zero `VUID-` messages.
+
+| Check | Reported result |
+| --- | --- |
+| Run count | 6/6 crashes, comprising three indirect and three direct diagnostic runs |
+| Instance validation | Loader output confirmed insertion of `VK_LAYER_KHRONOS_validation` |
+| Device validation | Loader output confirmed insertion of `VK_LAYER_KHRONOS_validation` on the device call stack |
+| Validation diagnostics | Zero `VUID-` messages across all six logs |
+| Termination | Each run exited with `0xc0000409` after the before-call marker. The corresponding after-call marker was absent. |
+| Driver | `igvk64.dll` on the Arc A770, driver `32.0.101.9175` |
+
+### Earlier missing-layer explanation
+
+The earlier loader output explicitly reported elevated permissions, ignored layer search-path environment variables, and failure to find `VK_LAYER_KHRONOS_validation`. This explains the missing layer in those elevated attempts. Khronos documents that the Vulkan loader ignores user-defined layer search paths for elevated applications. [Khronos loader documentation](https://github.com/KhronosGroup/Vulkan-Loader/blob/main/docs/LoaderLayerInterface.md#exception-for-elevated-privileges)
+
+The six follow-up logs confirmed layer insertion at both levels and the continuing process termination. The reported PowerShell pattern-array paste error affected the verification search.
+
+### Record provenance
+
+This follow-up records the owner's log review supplied on 7 December 2026. Raw rerun logs, the exact tested build identity, its relationship to the ZIP-started build, the rerun Windows build, and the validation-layer version remain to be attached or recorded. The historical environment above belongs to the original investigation.
+
+The driver crash's underlying cause and the exact Arc shader module's independent validity remain open.
 
 ## Graphics controls
 
@@ -38,7 +63,7 @@ The original report records five failures in five runs of the affected fixture a
 
 ## Outstanding verification
 
-- A crash run from the ZIP-started build is pending. Its receipt records a successful build.
+- The owner reports six validation-active follow-up crashes, documented above. Attach the raw rerun logs and establish their exact build identity and relationship to the ZIP-started build. The ZIP receipt records a successful build.
 - Intel's requested standalone Vulkan sample and verified reproduction steps are pending. A completed vendor handover would include an execution record tied to the exact sample revision, with the GPU, driver, Windows build, validation-layer version, attempt count, and observed result.
 - Access to a matching Arc A770 test environment for the engineer still needs to be arranged. Record any differences from the historical configuration.
 - The underlying cause, the affected driver range, and any impact beyond application-process termination remain undetermined.
@@ -64,4 +89,4 @@ Run the following in the download folder and compare the resulting hash.
 Get-FileHash -LiteralPath '.\Intel-1637-project-fixture-evidence.zip' -Algorithm SHA256
 ~~~
 
-The AnyPS5 ZIP built successfully. A crash run from that build and the standalone Vulkan sample remain pending.
+The AnyPS5 ZIP built successfully. The owner reports six validation-active follow-up crashes. Their exact linkage to this ZIP-started build remains to be recorded. The standalone Vulkan sample remains pending.
